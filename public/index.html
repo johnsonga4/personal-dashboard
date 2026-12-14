@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Dashboard</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Personal Dashboard</h1>
+
+    <!-- Profile card -->
+    <div class="profile">
+        <h2>My Profile</h2>
+
+        <p>Name: <span id="profileName">Your Name</span></p>
+        <p>Email: <span id="profileEmail">Your Email</span></p>
+        <p>Favorite Color: <span id="profileColor">Your Color</span></p>
+    </div>
+
+    <!-- User input form -->
+    <h2>Enter Your Information</h2>
+
+    <input type="text" id="name" placeholder="Enter your name">
+    <br>
+
+    <input type="email" id="email" placeholder="Enter your email">
+    <br>
+
+    <input type="text" id="color" placeholder="Enter your favorite color">
+    <br>
+
+    <button onclick="updateProfile()">Update Profile</button>
+
+    
+    <hr>
+<h2>My API Items</h2>
+
+<input type="text" id="apiItem" placeholder="Enter an item">
+<button onclick="addApiItem()">Add Item</button>
+
+<button onclick="loadItems()">View All Items</button>
+
+<p id="apiMessage"></p>
+<ol id="apiItemList"></ol>
+
+<script src="app.js"></script>
+</body>
+</html>
